@@ -16,6 +16,8 @@ COPY . .
 
 # Train ML models during container build if not present
 RUN python ml/train_models.py
+WORKDIR /app
+ENV pythonpath=/app
 
 EXPOSE 8000
 
