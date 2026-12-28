@@ -62,4 +62,7 @@ MediPredict/
 ├── schema.sql              # Database schema DDL & initial seed queries
 └── README.md               # Documentation
 ```
-
+## Team Contribution
+- Contributor: Sibket Reyaz
+- Role: Project Development and Documentation
+- Project: MediPredict AI
